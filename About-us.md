@@ -1,6 +1,6 @@
 Linz Lim (林丽婷) is a freelance designer with a passion for books and travel. Though she spends most of her time working on commercialised events, she finds time for personal projects that have special meaning for her.
  
-Over the years, her unique works have received the [Red Dot Design Award](https://www.red-dot.org/), [Hermes Creative Platinum Award](https://hermesawards.com/), [A’ Design Award](https://competition.adesignaward.com/), [Graphis Design Annual Award](http://www.graphis.com/awards/) and [K-Design Award](http://www.kdesignaward.com/). 
+Over the years, her unique works have received the [Red Dot Design Award](https://www.red-dot.org/), [Hermes Creative Platinum Award](https://hermesawards.com/), [A' Design Award](https://competition.adesignaward.com/), [Graphis Design Annual Award](http://www.graphis.com/awards/) and [K-Design Award](http://www.kdesignaward.com/). 
  
 PS: Linzy loves to laugh and is constantly looking for places with good weather. 
  
