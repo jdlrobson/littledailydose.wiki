@@ -1,5 +1,7 @@
-We are in the midst of consolidating book orders and looking forward to getting them sent out in May.
+A Little Daily Dose is a conventional book with an unconventional approach towards learning Chinese
+
+**LAUNCHING APRIL / MAY**
 
 ***
 
-Meanwhile, follow us on [Instagram](https://instagram.com/linzybearswings/) or [Kickstarter](https://www.kickstarter.com/projects/linzy/a-little-daily-dose) for more updates.
+Read more about the project on our [Kickstarter](https://www.kickstarter.com/projects/linzy/a-little-daily-dose) page
