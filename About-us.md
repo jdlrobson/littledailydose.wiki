@@ -11,8 +11,7 @@ or simply to say Hello.
 
 **L.** 
 - linzybearswings@gmail.com
-- Download her CV
 
-**J. **
+**J.**
 - jdlrobson@gmail.com
 - Visit his [website](https://jdlrobson.com/)
