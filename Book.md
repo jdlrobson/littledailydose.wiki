@@ -1,4 +1,6 @@
-A Little Daily Dose is a conventional book with an unconventional approach towards learning Chinese
+A Little Daily Dose is a conventional book with an unconventional approach towards learning Chinese.
+
+It has received the Hermes Creative Awards 2019 (Platinum Winner).
 
 ***
 
