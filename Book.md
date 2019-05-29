@@ -4,6 +4,8 @@ Through four bilingual short stories, colour-coded Chinese characters are slowly
 
 This project has received the Hermes Creative Awards 2019 (Platinum Winner).
 
-![A little daily dose won the Hermes platinum award](http://littledailydose.com/Award.png)
+***
 
-Read more about this project on  [Kickstarter Spotlight](https://www.kickstarter.com/projects/linzy/a-little-daily-dose) 
+Read more about this project on  [Kickstarter Spotlight](https://www.kickstarter.com/projects/linzy/a-little-daily-dose)
+
+![A little daily dose won the Hermes platinum award](http://littledailydose.com/Award.png)
