@@ -9,4 +9,3 @@ This project has received the [Hermes Creative Awards 2019](http://enter.hermesa
 
 Read more about this project on  [Kickstarter Spotlight](https://www.kickstarter.com/projects/linzy/a-little-daily-dose)
 
-![A little daily dose won the Hermes platinum award](https://littledailydose.com/Award.png)
