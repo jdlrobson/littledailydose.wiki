@@ -2,7 +2,7 @@ Welcome to the littledailydose wiki!
 
 * [1.01 一](1-01.html)
 * [2.01 二](2-01.html)
-* [2.02 人<sup>  >>> 亻 _Human_ Radical</sup>](2-02.html)
+* [2.02 人<sup>  &lt;&lt;&lt; 亻 _Human_ Radical</sup>](2-02.html)
 * [2.03 了](2-03.html)
 * [2.04 几](2-04.html)
 * [2.05 又](2-05.html)
