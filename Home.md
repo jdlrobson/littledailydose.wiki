@@ -13,7 +13,7 @@ Welcome to the littledailydose wiki!
 * [3.05 千](3-05.html)
 * [3.06 丈](3-06.html)
 * [3.07 也](3-07.html)
-* [3.08 个](3-08.html)
+* [3.08 个](3-08.html) <span>Classifier</span>
 * [3.09 么](3-09.html)
 * [3.10 干](3-10.html)
 * [3.11 才](3-11.html)
@@ -21,21 +21,21 @@ Welcome to the littledailydose wiki!
 * [3.13 久](3-13.html)
 * [3.14 之](3-14.html)
 * [3.15 大](3-15.html)
-* [3.16 己 <sup>  Phonetic </sup>](3-16.html)
-* [3.17 女 <sup>  + 女 _Female_ Radical</sup>](3-17.html)
-* [3.18 口 <sup>  + 口 _Mouth_ Radical</sup>](3-18.html)
-* [3.19 门 <sup>  + 门 _Door_ Radical</sup>](3-19.html)
+* [3.16 己](3-16.html) <span>Phonetic</span>
+* [3.17 女](3-17.html) <span>女 _Female_ Radical</span>
+* [3.18 口](3-18.html) <span>口 _Mouth_ Radical</span>
+* [3.19 门](3-19.html) <span>门 _Door_ Radical</span>
 * [3.20 工](3-20.html)
-* [4.01 水](4-01.html) <span>氵</span><span>冫 _Water-droplets_ Radical</span>
+* [4.01 水](4-01.html) <span>氵 _3 Water-droplets_ / </span><span>冫 _2 Water-droplets_ Radical</span>
 * [4.02 为](4-02.html)
 * [4.03 太](4-03.html)
 * [4.04 以](4-04.html)
 * [4.05 长](4-05.html)
 * [4.06 不](4-06.html)
 * [4.07 历](4-07.html)
-* [4.08 心 <sup>  + 心 / 忄 _Heart_ Radical</sup>](4-08.html)
+* [4.08 心](4-08.html) <span>心 / </span><span>忄 _Heart_ Radical</span>
 * [4.09 从](4-09.html)
-* [4.10 木 <sup>  + 木 _Wood_ Radical</sup>](4-10.html)
+* [4.10 木](4-10.html) <span>木 _Wood_ Radical</span>
 * [4.11 天](4-11.html)
 * [4.12 片](4-12.html)
 * [4.13 无](4-13.html)
@@ -43,16 +43,16 @@ Welcome to the littledailydose wiki!
 * [4.15 风](4-15.html)
 * [4.16 方](4-16.html)
 * [4.17 巨](4-17.html)
-* [4.18 月](4-18.html) <span>月 _Moon_ </span><span>月 _Meat_ Radical</span>
+* [4.18 月](4-18.html) <span>月 _Moon_ / </span><span>月 _Meat_ Radical</span>
 * [4.19 云](4-19.html)
 * [4.20 见](4-20.html)
-* [5.01 宁 <sup>  + 宀 _Roof_ Radical</sup>](5-01.html)
+* [5.01 宁](5-01.html) <span>宀 _Roof_ Radical</span>
 * [5.02 立](5-02.html)
 * [5.03 外](5-03.html)
 * [5.04 丝](5-04.html)
 * [5.05 平](5-05.html)
 * [5.06 东](5-06.html)
-* [5.07 包 <sup>  Phonetic </sup>](5-07.html)
+* [5.07 包](5-07.html) <span>Phonetic</span>
 * [5.08 甘](5-08.html)
 * [5.09 世](5-09.html)
 * [5.10 叶](5-10.html)
@@ -68,7 +68,7 @@ Welcome to the littledailydose wiki!
 * [6.04 她](6-04.html)
 * [6.05 那](6-05.html)
 * [6.06 有](6-06.html)
-* [6.07 冲 <sup>  Phonetic </sup>](6-07.html)
+* [6.07 冲](6-07.html) <span>Phonetic</span>
 * [6.08 因](6-08.html)
 * [6.09 好](6-09.html)
 * [6.10 西](6-10.html)
@@ -85,7 +85,7 @@ Welcome to the littledailydose wiki!
 * [6.21 在](6-21.html)
 * [6.22 后](6-22.html)
 * [6.23 老](6-23.html)
-* [6.24 托 <sup>  + 扌 _Hand_ Radical*</sup>](6-24.html)
+* [6.24 托](6-24.html) <span>扌 _Hand_ Radical*</span>
 * [6.25 传](6-25.html)
 * [6.26 光](6-26.html)
 * [6.27 名](6-27.html)
@@ -97,20 +97,20 @@ Welcome to the littledailydose wiki!
 * [7.03 但](7-03.html)
 * [7.04 还](7-04.html)
 * [7.05 冷](7-05.html)
-* [7.06 饭 <sup>  + 饣 _Food_ Radical</sup>](7-06.html)
+* [7.06 饭](7-06.html) <span>饣 _Food_ Radical</span>
 * [7.07 忘](7-07.html)
 * [7.08 我](7-08.html)
 * [7.09 层](7-09.html)
 * [7.10 没](7-10.html)
 * [7.11 怀](7-11.html)
 * [7.12 里](7-12.html)
-* [7.13 这 <sup>  + 辶 _Movement_ Radical*</sup>](7-13.html)
-* [7.14 时 <sup>  + 日 _Sun_ Radical</sup>](7-14.html)
-* [7.15 足 <sup>  + 足 _Foot_ Radical</sup>](7-15.html)
+* [7.13 这](7-13.html) <span>辶 _Movement_ Radical</span>
+* [7.14 时](7-14.html) <span>日 _Sun_ Radical</span>
+* [7.15 足](7-15.html) <span>足 _Foot_ Radical</span>
 * [7.16 矣](7-16.html)
 * [8.01 鱼](8-01.html)
 * [8.02 所](8-02.html)
-* [8.03 和 <sup>  + 禾 _Grain_ Radical</sup>](8-03.html)
+* [8.03 和](8-03.html) <span>禾 _Grain_ Radical</span>
 * [8.04 变](8-04.html)
 * [8.05 的](8-05.html)
 * [8.06 表](8-06.html)
@@ -118,15 +118,15 @@ Welcome to the littledailydose wiki!
 * [8.08 饱](8-08.html)
 * [8.09 抱](8-09.html)
 * [8.10 到](8-10.html)
-* [8.11 拥 <sup>  Phonetic </sup>](8-11.html)
-* [9.01 看 <sup>  + 目 _Eye_ Radical</sup>](9-01.html)
+* [8.11 拥](8-11.html) <span>Phonetic</span>
+* [9.01 看](9-01.html) <span>目 _Eye_ Radical</span>
 * [9.02 显](9-02.html)
 * [9.03 亮](9-03.html)
-* [9.04 诱 <sup>  + 讠 _Speech_ Radical</sup>](9-04.html)
+* [9.04 诱](9-04.html) <span>讠 _Speech_ Radical</span>
 * [9.05 虽](9-05.html)
 * [9.06 是](9-06.html)
 * [9.07 觉](9-07.html)
-* [9.08 点 <sup>  + 灬 _Fire_ Radical*</sup>](9-08.html)
+* [9.08 点](9-08.html)
 * [9.09 洗](9-09.html)
 * [9.10 很](9-10.html)
 * [9.11 相](9-11.html)
@@ -135,12 +135,12 @@ Welcome to the littledailydose wiki!
 * [10.02 浴](10-02.html)
 * [10.03 桑](10-03.html)
 * [10.04 拿](10-04.html)
-* [10.05 特 <sup>  + 牛 _Cow_ Radical</sup>](10-05.html)
+* [10.05 特](10-05.html) <span>牛 _Cow_ Radical</span>
 * [10.06 旅](10-06.html)
-* [10.07 通 <sup>  Phonetic </sup>](10-07.html)
-* [10.08 部 <sup>  + 阝 _Right-ear/City_ Radical</sup>](10-08.html)
+* [10.07 通](10-07.html) <span>Phonetic</span>
+* [10.08 部](10-08.html) <span>阝 _Right-ear/City_ Radical</span>
 * [10.09 离](10-09.html)
-* [10.10 被 <sup>  + 衤 _Clothing_ / 礻 _Spiritual_ Radical</sup>](10-10.html)
+* [10.10 被](10-10.html) <span>衤 _Clothing_ / </span><span>礻 _Spiritual_ Radical</span>
 * [10.11 调](10-11.html)
 * [10.12 换](10-12.html)
 * [10.13 能](10-13.html)
@@ -153,30 +153,30 @@ Welcome to the littledailydose wiki!
 * [11.05 常](11-05.html)
 * [11.06 眼](11-06.html)
 * [11.07 移](11-07.html)
-* [11.08 理](11-08.html)
+* [11.08 理](11-08.html) <span>王 _King_ Radical</span>
 * [11.09 率](11-09.html)
 * [11.10 排](11-10.html)
 * [11.11 第](11-11.html)
 * [11.12 偶](11-12.html)
 * [11.13 得](11-13.html)
 * [11.14 脸](11-14.html)
-* [11.15 盖 <sup>  + 皿 _Dish_ Radical</sup>](11-15.html)
+* [11.15 盖](11-15.html) <span>皿 _Dish_ Radical</span>
 * [11.16 着](11-16.html)
-* [11.17 随 <sup>  + 阝 _Left-ear/Mound_ Radical</sup>](11-17.html)
+* [11.17 随](11-17.html) <span>阝 _Left-ear/Mound_ Radical</span>
 * [11.18 捺](11-18.html)
-* [11.19 情 <sup>  Phonetic </sup>](11-19.html)
+* [11.19 情](11-19.html) <span>Phonetic</span>
 * [11.20 假](11-20.html)
 * [11.21 断](11-21.html)
 * [12.01 温](12-01.html)
-* [12.02 期 <sup>  Phonetic </sup>](12-02.html)
+* [12.02 期](12-02.html) <span>Phonetic</span>
 * [12.03 就](12-03.html)
 * [12.04 游](12-04.html)
-* [12.05 然 <sup>  + 灬 _Fire_ Radical*</sup>](12-05.html)
+* [12.05 然](12-05.html) <span>灬 _Fire_ Radical*</span>
 * [12.06 最](12-06.html)
-* [12.07 遍 <sup>  Phonetic </sup>](12-07.html)
-* [12.08 等 <sup>  + ⺮ _Bamboo_ Radical</sup>](12-08.html)
+* [12.07 遍](12-07.html) <span>Phonetic</span>
+* [12.08 等](12-08.html) <span>⺮ _Bamboo_ Radical</span>
 * [12.09 道](12-09.html)
 * [12.10 遇](12-10.html)
 * [12.11 提](12-11.html)
 * [12.12 程](12-12.html)
-* [12.13 落 <sup>  + 艹 _Grass_ Radical</sup>](12-13.html)
+* [12.13 落](12-13.html) <span>艹 _Grass_ Radical</span>
