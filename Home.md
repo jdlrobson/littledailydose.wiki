@@ -173,7 +173,7 @@ Welcome to the littledailydose wiki!
 * [12.04 游](12-04.html)
 * [12.05 然](12-05.html)
 * [12.06 最](12-06.html)
-* [12.07 遍](12-07.html)
+* [12.07 遍 <sup>  Phonetic </sup>](12-07.html)
 * [12.08 等](12-08.html)
 * [12.09 道](12-09.html)
 * [12.10 遇](12-10.html)
