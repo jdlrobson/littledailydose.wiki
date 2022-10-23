@@ -2,7 +2,7 @@ Welcome to the littledailydose wiki!
 
 * [1.01 一](1-01.html)
 * [2.01 二](2-01.html)
-* [2.02 人 <sup>  + 亻 _Human_ Radical</sup>](2-02.html)
+* [2.02 人](2-02.html) <span>亻 _Human_ Radical</span>
 * [2.03 了](2-03.html)
 * [2.04 几](2-04.html)
 * [2.05 又](2-05.html)
@@ -26,7 +26,7 @@ Welcome to the littledailydose wiki!
 * [3.18 口 <sup>  + 口 _Mouth_ Radical</sup>](3-18.html)
 * [3.19 门 <sup>  + 门 _Door_ Radical</sup>](3-19.html)
 * [3.20 工](3-20.html)
-* [4.01 水 <sup>  + 氵 / 冫 _Water-droplets_ Radical</sup>](4-01.html)
+* [4.01 水](4-01.html) <span>氵</span><span>冫 _Water-droplets_ Radical</span>
 * [4.02 为](4-02.html)
 * [4.03 太](4-03.html)
 * [4.04 以](4-04.html)
@@ -43,7 +43,7 @@ Welcome to the littledailydose wiki!
 * [4.15 风](4-15.html)
 * [4.16 方](4-16.html)
 * [4.17 巨](4-17.html)
-* [4.18 月 <sup>  + 月 _Moon_ / _Meat_ Radical</sup>](4-18.html)
+* [4.18 月](4-18.html) <span>月 _Moon_ </span><span>月 _Meat_ Radical</span>
 * [4.19 云](4-19.html)
 * [4.20 见](4-20.html)
 * [5.01 宁 <sup>  + 宀 _Roof_ Radical</sup>](5-01.html)
