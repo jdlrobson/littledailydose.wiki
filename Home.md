@@ -43,7 +43,7 @@ Welcome to the littledailydose wiki!
 * [4.15 风](4-15.html)
 * [4.16 方](4-16.html)
 * [4.17 巨](4-17.html)
-* [4.18 月 <sup>  + 心 / 忄 _Heart_ Radical</sup>](4-18.html)
+* [4.18 月 <sup>  + 月 _Moon_ / _Meat_ Radical</sup>](4-18.html)
 * [4.19 云](4-19.html)
 * [4.20 见](4-20.html)
 * [5.01 宁 <sup>  + 宀 _Roof_ Radical</sup>](5-01.html)
