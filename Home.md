@@ -13,7 +13,7 @@ Welcome to the littledailydose wiki!
 * [3.05 千](3-05.html)
 * [3.06 丈](3-06.html)
 * [3.07 也](3-07.html)
-* [3.08 个](3-08.html) <span>Classifier</span>
+* [3.08 个](3-08.html) <span>Classifier introduction</span>
 * [3.09 么](3-09.html)
 * [3.10 干](3-10.html)
 * [3.11 才](3-11.html)
