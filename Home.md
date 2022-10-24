@@ -116,7 +116,7 @@ Welcome to the littledailydose wiki!
 * [8.06 表](8-06.html)
 * [8.07 泡](8-07.html)
 * [8.08 饱](8-08.html)
-* [8.09 抱](8-09.html) <span>扌 _Hand_ Radical*</span>
+* [8.09 抱](8-09.html) <span>扌 _Hand_ Radical</span>
 * [8.10 到](8-10.html)
 * [8.11 拥](8-11.html) <span>Phonetic</span>
 * [9.01 看](9-01.html) <span>目 _Eye_ radical</span>
