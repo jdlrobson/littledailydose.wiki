@@ -85,7 +85,7 @@ Welcome to the littledailydose wiki!
 * [6.21 在](6-21.html)
 * [6.22 后](6-22.html)
 * [6.23 老](6-23.html)
-* [6.24 托](6-24.html) <span>扌 _Hand_ Radical*</span>
+* [6.24 托](6-24.html)
 * [6.25 传](6-25.html)
 * [6.26 光](6-26.html)
 * [6.27 名](6-27.html)
@@ -116,7 +116,7 @@ Welcome to the littledailydose wiki!
 * [8.06 表](8-06.html)
 * [8.07 泡](8-07.html)
 * [8.08 饱](8-08.html)
-* [8.09 抱](8-09.html)
+* [8.09 抱](8-09.html) <span>扌 _Hand_ Radical*</span>
 * [8.10 到](8-10.html)
 * [8.11 拥](8-11.html) <span>Phonetic</span>
 * [9.01 看](9-01.html) <span>目 _Eye_ radical</span>
