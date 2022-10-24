@@ -86,7 +86,7 @@ Welcome to the littledailydose wiki!
 * [6.22 后](6-22.html)
 * [6.23 老](6-23.html)
 * [6.24 托](6-24.html)
-* [6.25 传](6-25.html)
+* [6.25 传](6-25.html) <span>Phonetic component</span>
 * [6.26 光](6-26.html)
 * [6.27 名](6-27.html)
 * [6.28 朵](6-28.html)
