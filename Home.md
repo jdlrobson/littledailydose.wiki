@@ -21,7 +21,7 @@ Welcome to the littledailydose wiki!
 * [3.13 久](3-13.html)
 * [3.14 之](3-14.html)
 * [3.15 大](3-15.html)
-* [3.16 己](3-16.html) <span>Phonetic</span>
+* [3.16 己](3-16.html) <span>Phonetic component</span>
 * [3.17 女](3-17.html) <span>女 _Female_ radical</span>
 * [3.18 口](3-18.html) <span>口 _Mouth_ radical</span>
 * [3.19 门](3-19.html) <span>门 _Door_ radical</span>
@@ -52,7 +52,7 @@ Welcome to the littledailydose wiki!
 * [5.04 丝](5-04.html)
 * [5.05 平](5-05.html)
 * [5.06 东](5-06.html)
-* [5.07 包](5-07.html) <span>Phonetic</span>
+* [5.07 包](5-07.html) <span>Phonetic component</span>
 * [5.08 甘](5-08.html)
 * [5.09 世](5-09.html)
 * [5.10 叶](5-10.html)
@@ -68,7 +68,7 @@ Welcome to the littledailydose wiki!
 * [6.04 她](6-04.html)
 * [6.05 那](6-05.html)
 * [6.06 有](6-06.html)
-* [6.07 冲](6-07.html) <span>Phonetic</span>
+* [6.07 冲](6-07.html) <span>Phonetic component</span>
 * [6.08 因](6-08.html)
 * [6.09 好](6-09.html)
 * [6.10 西](6-10.html)
@@ -118,7 +118,7 @@ Welcome to the littledailydose wiki!
 * [8.08 饱](8-08.html)
 * [8.09 抱](8-09.html) <span>扌 _Hand_ Radical</span>
 * [8.10 到](8-10.html)
-* [8.11 拥](8-11.html) <span>Phonetic</span>
+* [8.11 拥](8-11.html) <span>Phonetic component</span>
 * [9.01 看](9-01.html) <span>目 _Eye_ radical</span>
 * [9.02 显](9-02.html)
 * [9.03 亮](9-03.html)
@@ -137,7 +137,7 @@ Welcome to the littledailydose wiki!
 * [10.04 拿](10-04.html)
 * [10.05 特](10-05.html) <span>牛 _Cow_ radical</span>
 * [10.06 旅](10-06.html)
-* [10.07 通](10-07.html) <span>Phonetic</span>
+* [10.07 通](10-07.html) <span>Phonetic component</span>
 * [10.08 部](10-08.html) <span>阝 _Right-ear/City_ radical</span>
 * [10.09 离](10-09.html)
 * [10.10 被](10-10.html) <span>衤 _Clothing_ radical</span><span>礻 _Spiritual_ radical</span>
@@ -164,16 +164,16 @@ Welcome to the littledailydose wiki!
 * [11.16 着](11-16.html)
 * [11.17 随](11-17.html) <span>阝 _Left-ear/Mound_ radical</span>
 * [11.18 捺](11-18.html)
-* [11.19 情](11-19.html) <span>Phonetic</span>
+* [11.19 情](11-19.html) <span>Phonetic component</span>
 * [11.20 假](11-20.html)
 * [11.21 断](11-21.html)
 * [12.01 温](12-01.html)
-* [12.02 期](12-02.html) <span>Phonetic</span>
+* [12.02 期](12-02.html) <span>Phonetic component</span>
 * [12.03 就](12-03.html)
 * [12.04 游](12-04.html)
 * [12.05 然](12-05.html) <span>灬 _Fire_ Radical*</span>
 * [12.06 最](12-06.html)
-* [12.07 遍](12-07.html) <span>Phonetic</span>
+* [12.07 遍](12-07.html) <span>Phonetic component</span>
 * [12.08 等](12-08.html) <span>⺮ _Bamboo_ radical</span>
 * [12.09 道](12-09.html)
 * [12.10 遇](12-10.html)
