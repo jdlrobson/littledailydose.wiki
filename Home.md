@@ -138,7 +138,7 @@ Welcome to the littledailydose wiki!
 * [10.05 特](10-05.html) <span>牛 _Cow_ radical</span>
 * [10.06 旅](10-06.html)
 * [10.07 通](10-07.html) <span>Phonetic component</span>
-* [10.08 部](10-08.html) <span>阝 _Right-ear/City_ radical</span>
+* [10.08 部](10-08.html) <span>阝 _(Right-ear) City_ radical</span>
 * [10.09 离](10-09.html)
 * [10.10 被](10-10.html) <span>衤 _Clothing_ radical</span><span>礻 _Spiritual_ radical</span>
 * [10.11 调](10-11.html)
@@ -162,7 +162,7 @@ Welcome to the littledailydose wiki!
 * [11.14 脸](11-14.html)
 * [11.15 盖](11-15.html) <span>皿 _Dish_ radical</span>
 * [11.16 着](11-16.html)
-* [11.17 随](11-17.html) <span>阝 _Left-ear/Mound_ radical</span>
+* [11.17 随](11-17.html) <span>阝 _(Left-ear) Mound_ radical</span>
 * [11.18 捺](11-18.html)
 * [11.19 情](11-19.html) <span>Phonetic component</span>
 * [11.20 假](11-20.html)
