@@ -33,7 +33,7 @@ Welcome to the littledailydose wiki!
 * [4.05 长](4-05.html)
 * [4.06 不](4-06.html)
 * [4.07 历](4-07.html)
-* [4.08 心](4-08.html) <span>心 _Heart_ radical</span><span>忄 _Heart_ radical</span>
+* [4.08 心](4-08.html) <span>心 忄 _Heart_ radical</span>
 * [4.09 从](4-09.html)
 * [4.10 木](4-10.html) <span>木 _Wood_ radical</span>
 * [4.11 天](4-11.html)
@@ -171,7 +171,7 @@ Welcome to the littledailydose wiki!
 * [12.02 期](12-02.html) <span>Phonetic component</span>
 * [12.03 就](12-03.html)
 * [12.04 游](12-04.html)
-* [12.05 然](12-05.html) <span>灬 _Fire_ Radical</span><span>火 _Fire_ Radical</span><span>犭 _Animal_ Radical</span>
+* [12.05 然](12-05.html) <span>灬 火 _Fire_ Radical</span><span>犭 _Animal_ Radical</span>
 * [12.06 最](12-06.html)
 * [12.07 遍](12-07.html) <span>Phonetic component</span>
 * [12.08 等](12-08.html) <span>⺮ _Bamboo_ radical</span>
