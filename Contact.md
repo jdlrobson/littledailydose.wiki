@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/48169900/55642755-3cdf1d80-5786-11e9-9f42-75cd0bd621f3.png)
 
-**[Linz Lim](https://read.cv/linzybearswings)** & **[Jon Robson](https://jdlrobson.com/)** created and published A Little Daily Dose. This is an ongoing project to document and share their Chinese learning adventures.
+**[Linz Lim](https://linzlim.fyi/)** & **[Jon Robson](https://jdlrobson.com/)** created and published A Little Daily Dose. This is an ongoing project to document and share their Chinese learning adventures.
 
 ***
 
